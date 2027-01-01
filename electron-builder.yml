@@ -1,0 +1,33 @@
+appId: app.mirrorx.desktop
+productName: MirrorX
+directories:
+  output: dist
+files:
+  - out/**
+  - package.json
+extraResources:
+  - from: resources/bin
+    to: bin
+  - from: licenses
+    to: licenses
+electronLanguages:
+  - en-US
+# Stops the packaged exe from being used as a general-purpose Node.js runtime.
+electronFuses:
+  runAsNode: false
+  enableNodeOptionsEnvironmentVariable: false
+  enableNodeCliInspectArguments: false
+  enableEmbeddedAsarIntegrityValidation: true
+  onlyLoadAppFromAsar: true
+win:
+  target:
+    - target: nsis
+      arch: x64
+  icon: build/icon.ico
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  artifactName: MirrorX-Setup-${version}.${ext}
+  packElevateHelper: false
+  include: build/installer.nsh

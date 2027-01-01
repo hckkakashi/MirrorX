@@ -1,0 +1,36 @@
+{
+  "name": "mirrorx",
+  "productName": "MirrorX",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Lightweight USB screen and audio mirroring for Android phones",
+  "main": "out/main/index.js",
+  "scripts": {
+    "fetch-binaries": "node scripts/fetch-binaries.mjs",
+    "predev": "npm run fetch-binaries",
+    "prebuild": "npm run fetch-binaries",
+    "dev": "electron-vite dev",
+    "build": "npm run typecheck && electron-vite build",
+    "start": "electron-vite preview",
+    "typecheck": "tsc --noEmit",
+    "dist": "npm run build && electron-builder --win --publish never",
+    "benchmark": "node scripts/benchmark.ts",
+    "test": "node --test \"tests/*.test.ts\""
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "electron": "^45.8.3",
+    "electron-builder": "^26.18.0",
+    "electron-vite": "^6.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}

@@ -1,0 +1,27 @@
+MirrorX includes the following third-party software, unmodified.
+
+scrcpy 5.2 - Apache License 2.0 (bin\scrcpy\LICENSE.txt)
+  https://github.com/Genymobile/scrcpy
+  scrcpy is made by Genymobile and Romain Vimont. MirrorX is not affiliated with them.
+
+Libraries shipped with the official scrcpy Windows build, as separate DLL files that you
+may replace with your own compatible builds:
+
+  FFmpeg 9.1 - GNU LGPL 2.1 or later (FFmpeg-LGPL-2.1.txt)
+    Source: https://ffmpeg.org/releases/ffmpeg-9.1.tar.xz
+  libusb 1.0.30 - GNU LGPL 2.1 or later (libusb-LGPL-2.1.txt)
+    Source: https://github.com/libusb/libusb/archive/refs/tags/v1.0.30.tar.gz
+  SDL 3.4.22 - zlib License (SDL-zlib.txt)
+  dav1d 1.5.5 - BSD 2-Clause (dav1d-BSD-2-Clause.txt)
+  zlib - zlib License (zlib.txt)
+  Build scripts: https://github.com/Genymobile/scrcpy/tree/v5.2/app/deps
+
+Android Debug Bridge 37.0.3 - notices in bin\adb\NOTICE.txt
+  https://developer.android.com/tools/releases/platform-tools
+  Android is a trademark of Google LLC.
+
+Electron and Chromium - LICENSE.electron.txt and LICENSES.chromium.html in the
+  installation folder. https://www.electronjs.org
+
+React - MIT License (React-MIT.txt)
+  https://react.dev
